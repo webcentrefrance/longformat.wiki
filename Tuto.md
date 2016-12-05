@@ -2,7 +2,7 @@
 
 Nous allons voir dans ce guide les différents éléments HTML qui composent les article grands formats. 
 
-Pour rappel, la maquette du grand format est disponible par ici (https://github.com/webcentrefrance/longformat), il vous suffit de la télécharger en cliquant sur le bouton _« Clone or download »_.
+Pour rappel, la maquette du grand format est disponible par ici (https://github.com/webcentrefrance/longformat), il vous suffit de la télécharger en cliquant sur le bouton _« Clone or download »_ puis _Download zip_.
 
 Pour ouvrir et éditer de la manière la plus simple et la plus efficace possible le fichier __index.html__ téléchargez l'application Google Chrome Caret, que vous trouverez ici (https://chrome.google.com/webstore/detail/caret/fljalecfjciodhpcledpamjachpmelml). Lancez l'application et glissez ou ouvrez votre fichier __index.html__ directement dedans.
 
