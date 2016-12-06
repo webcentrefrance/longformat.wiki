@@ -166,6 +166,6 @@ Exemple :
     <!-- IMAGE PLEINE LARGEUR FIN -->
 ```
 
-Ici l'`id` est `chap2` donc il correspond au chapitre 2 de votre menu qui porte l'attribut `href=#chap2`.
+Ici l'`id` est `chap2` donc il correspond au chapitre 2 de votre menu qui porte l'attribut `href="#chap2"`.
 
 Et voilà !
