@@ -53,6 +53,23 @@ Vous avez la possibilité de changer le titre entre les balises `<h1>` et rajout
 ```
 L'adresse de l'image est à indiquer après le `src=` et correspond au dossier local (sur votre ordinateur) et au nom de l'image que vous voulez insérer. Vous pouvez également rajouter une légende entre les balises `<figcaption>`.
 
+- __L'ajout d'images multiples:__
+
+```html
+      <!-- IMAGES MULTIPLE INTEGREE A L'ARTICLE -->
+      <figure>
+        <img src="premiere-image.jpg" alt="" />
+      </figure>
+      <div class="multiple-photo">
+        <figure>
+          <img src="deuxieme-image.jpg" alt="">
+          <img src="troisieme-image.jpg" alt="">
+        </figure>
+      <figcaption>Une légende pour une photo</figcaption>
+      </div>
+      <!-- IMAGES MULTIPLE INTEGREE A L'ARTICLE FIN -->
+```
+
 - __L'ajout d'un carrousel d'images :__
 
 ```html
