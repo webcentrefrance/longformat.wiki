@@ -58,12 +58,12 @@ L'adresse de l'image est à indiquer après le `src=` et correspond au dossier l
 ```html
       <!-- IMAGES MULTIPLE INTEGREE A L'ARTICLE -->
       <figure>
-        <img src="premiere-image.jpg" alt="" />
+        <img src="img/premiere-image.jpg" alt="" />
       </figure>
       <div class="multiple-photo">
         <figure>
-          <img src="deuxieme-image.jpg" alt="">
-          <img src="troisieme-image.jpg" alt="">
+          <img src="img/deuxieme-image.jpg" alt="">
+          <img src="img/troisieme-image.jpg" alt="">
         </figure>
       <figcaption>Une légende pour une photo</figcaption>
       </div>
