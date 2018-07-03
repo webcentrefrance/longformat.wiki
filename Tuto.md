@@ -82,7 +82,7 @@ L'adresse de l'image est à indiquer après le `src=` et correspond au dossier l
       <!-- CAROUSSEL IMAGES FIN -->
 ```
 > Bonnes pratiques concernant l'ajout d'images :
-> Veillez bien à réduire la taille des photos que vous utilisez. Pour les images de début de chapitre, une largeur de 2000px est suffisante, pour les images à l'intérieur de l'article, 900px de largeur est suffisant.
+> Veillez bien à réduire la taille des photos que vous utilisez. Pour les images de début de chapitre, une largeur de 2000px est suffisante, pour les images à l'intérieur de l'article, 1000px de largeur est suffisant.
 > Dernière astuce, compressez vos images à l'aide de [compressor.io](https://compressor.io/). Tout cela vise à réduire le poids des images, ce qui est primordial pour que les pages se chargent plus vite.
 
 De la même manière que l'ajout habituel d'image, le lien de l'image est à insérer après `src=`. Rajoutez autant de lignes `<div> <img src="img/IMG_2959.jpg" alt="" /> </div>` que nécessaire.
